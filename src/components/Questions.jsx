@@ -1,10 +1,10 @@
 import Options from './Options';
 
-function Questions({ question, dispatch, answer }) {
+function Questions({ question }) {
   return (
     <div>
       <h4>{question.question}</h4>
-      <Options question={question} dispatch={dispatch} answer={answer} />
+      <Options question={question} />
     </div>
   );
 }

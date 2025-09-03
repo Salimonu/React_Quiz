@@ -1,4 +1,8 @@
-function NextButton({ dispatch, answer, index, numQuestions, status }) {
+import { useQuiz } from '../hooks/useQuiz';
+
+function NextButton() {
+  const { answer, index, numQuestions, dispatch, status } = useQuiz();
+
   if (answer === null) return null;
   if (index < numQuestions - 1)
     return (

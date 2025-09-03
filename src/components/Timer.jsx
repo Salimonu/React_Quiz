@@ -1,8 +1,8 @@
 import { useEffect } from 'react';
+import { useQuiz } from '../hooks/useQuiz';
 
-function Timer({ dispatch, secondsremaining }) {
-  const mins = Math.floor(secondsremaining / 60);
-  const secs = secondsremaining % 60;
+function Timer() {
+  const { mins, secs, dispatch } = useQuiz();
 
   useEffect(
     function () {
